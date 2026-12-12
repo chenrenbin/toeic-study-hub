@@ -1,0 +1,8 @@
+[
+  {"id": "mixed", "instructions": "运行 npm test，核对 mixed case 中的已暂存、未暂存、未跟踪与重复分组。", "required": true},
+  {"id": "paths", "instructions": "核对 mixed case 中带空格、Markdown 特殊字符和已暂存重命名的完整路径。", "required": true},
+  {"id": "subdirectory", "instructions": "验证从子目录执行仍显示根目录的改动。", "required": true},
+  {"id": "no-mutation", "instructions": "对照运行前后的 Git 索引内容、工作区文件和机器可读状态。", "required": true},
+  {"id": "clean", "instructions": "核对清洁仓库的标准输出和成功退出状态。", "required": true},
+  {"id": "outside", "instructions": "核对非 Git 目录的错误输出和失败退出状态。", "required": true}
+]

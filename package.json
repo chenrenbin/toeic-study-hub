@@ -1,0 +1,9 @@
+{
+  "name": "git-change-brief",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {"brief": "node bin/git-change-brief.js", "test": "node --test"},
+  "devDependencies": {"dev-mate": "file:.dev-mate/toolkit/dev-mate-1.0.0.tgz"}
+}
